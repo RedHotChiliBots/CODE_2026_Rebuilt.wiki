@@ -37,3 +37,17 @@ One-time setup per computer (Windows OS):
 3. Open Git Bash or PowerShell in VS Code and run:
    ```bash
    git lfs install
+
+### GitHub basics (what you should be able to do)
+
+You do not need to be a Git expert to contribute.
+
+At a minimum, you should be able to:
+- clone a repository
+- create a branch
+- push changes to your branch
+- open a pull request
+- respond to review comments
+
+If you’re not sure how to do one of these yet, that’s normal.  
+Ask, pair with someone, or look at an existing pull request as an example.
