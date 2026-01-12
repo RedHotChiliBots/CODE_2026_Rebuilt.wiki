@@ -5,12 +5,13 @@ This page lists the tools required to work on the team repositories.
 If something here is missing or out of date, update the wiki.
 
 ## Code tools
-- **WPILib VS Code**  
-  Use the WPILib installer.  
+- **WPILib VS Code (Windows OS)**  
+  Use the [WPILib installer](https://packages.wpilib.workers.dev/installer/v2026.1.1/Win64/WPILib_Windows-2026.1.1.iso).  
   Do not install WPILib from the VS Code Marketplace.
+  Official [installation guide](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/wpilib-setup.html) and [release notes](https://github.com/wpilibsuite/allwpilib/releases/tag/v2026.1.1).
 
 - **Java**  
-  Use the Java version bundled with the current WPILib release.
+  Use the Java version bundled with the current WPILib release (Java 21).
 
 - **Git**  
   Used for version control and collaboration.
