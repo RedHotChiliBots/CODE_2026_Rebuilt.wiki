@@ -30,7 +30,7 @@ If you’re unsure:
 Start here, then follow the links below.
 
 ## Pages
-- **How We Work** — shared expectations for code and CAD
+- [**How We Work**](https://github.com/RedHotChiliBots/CODE_2026_Rebuilt/wiki/How-We-Work) — shared expectations for code and CAD
 - **Project Board** — how we decide what matters right now
 - **Tools & Setup** — what needs to be installed before you start
 
