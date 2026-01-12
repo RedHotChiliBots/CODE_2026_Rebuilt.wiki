@@ -17,29 +17,29 @@ The board helps us:
 ## Column meanings
 
 ### Backlog
-Good ideas that are not being worked on yet.  
-Anyone can add items here.  
-Nothing in this column is urgent or promised.
+- Good ideas that are not being worked on yet.  
+- Anyone can add items here.  
+- Nothing in this column is urgent or promised.
 
 ### This Week
-The team has agreed this work matters right now.  
-Items here should have a clear owner and move to In Progress quickly.  
-If something sits here too long, we should decide whether it still matters.
+- The team has agreed this work matters right now.  
+- Items here should have a clear owner and move to In Progress quickly. Other work belongs in Backlog until the team agrees it’s a priority.
+- If something sits here too long, we should decide whether it still matters.
 
 ### In Progress
-Someone is actively working on this item.  
-Hands are on tools, code, or CAD.  
-If work stops, move the item to Blocked.
+- Someone is actively working on this item.  
+- Hands are on tools, code, or CAD.  
+- If work stops, move the item to Blocked.
 
 ### Blocked
-Progress is prevented by something external (parts, decisions, reviews, access).  
-Blocked items should be discussed every meeting.  
-This indicates a dependency or access issue, not a lack of effort.
+- Progress is prevented by something external (parts, decisions, reviews, access).  
+- Blocked items should be discussed every meeting.  
+- This indicates a dependency or access issue, not a lack of effort.
 
 ### Done
-Work is complete and reviewed.  
-This item improved the robot or directly enabled improvement.  
-If it did not make the robot better, it does not belong here.
+- Work is complete and reviewed.  
+- This item improved the robot or directly enabled improvement.  
+- If it did not make the robot better, it does not belong here.
 
 ## Moving cards
 Cards should move honestly:
