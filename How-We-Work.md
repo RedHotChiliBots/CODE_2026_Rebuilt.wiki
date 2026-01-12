@@ -53,7 +53,7 @@ They are **not** about:
 - The most recent push must be reviewed
 - If feedback is given, respond or discuss it
 
-If a pull request is blocked, the reason should be visible in the comments.
+If a pull request is blocked, the reason should be visible in the comments so it can be addressed.
 
 ## Merging
 We normally **squash and merge**.
