@@ -21,6 +21,9 @@ If something here is missing or out of date, update the wiki.
 - **Git**  
   Used for version control and collaboration.  Comes bundled with the packaged install.
 
+- **Set-up Instructions After Download of WPILib Installer**  
+  TO BE ADDED SOON...
+
 ## CAD tools
 - Use the team’s chosen CAD system (e.g., Onshape or SolidWorks).
 - This repo uses **Git LFS** for CAD files and exports.
