@@ -3,7 +3,7 @@
 **Start here.**
 
 This wiki explains **how our team works** when we’re using GitHub, planning work, and building the robot.  
-These expectations apply across **code, CAD, and integration**, even though the work lives in different repositories.
+These expectations apply across **code, CAD, and integration**, even though the work lives in different repos.
 
 This is not a rulebook and it’s not micromanagement.  
 It exists so we spend less time arguing about process and more time making the robot better.
