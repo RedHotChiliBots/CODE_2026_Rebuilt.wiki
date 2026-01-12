@@ -34,7 +34,7 @@ Instead:
 - Merge it
 - Delete the branch
 
-Branches are temporary by design.
+Branches are temporary by design. Keeping them short-lived helps avoid confusion later.
 
 ## Reviews
 Reviews exist to:
