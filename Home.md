@@ -31,7 +31,7 @@ Start here, then follow the links below.
 
 ## Pages
 - [**How We Work**](https://github.com/RedHotChiliBots/CODE_2026_Rebuilt/wiki/How-We-Work) — shared expectations for code and CAD
-- **Project Board** — how we decide what matters right now
+- [**Project Board**](https://github.com/RedHotChiliBots/CODE_2026_Rebuilt/wiki/Project-Board) — how we decide what matters right now
 - **Tools & Setup** — what needs to be installed before you start
 
 > If something isn’t clear, that’s a documentation problem — not a people problem.  
