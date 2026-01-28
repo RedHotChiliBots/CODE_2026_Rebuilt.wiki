@@ -24,9 +24,13 @@ If something here is missing or out of date, update the wiki.
   - **Git**  
   Used for version control and collaboration.  Comes bundled with the packaged install.
 
-- **AdvantageScope**
+- **Available from VSCode -> Start Tool
+  - **AdvantageScope**
+
+  - **Elastic**
 
 - **PathPlanner**
+  Use the install links found [here](https://pathplanner.dev/home.html).
 
 ## CAD tools
 - Use the team’s chosen CAD system (SolidWorks).
