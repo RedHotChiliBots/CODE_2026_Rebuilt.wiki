@@ -22,7 +22,11 @@ If something here is missing or out of date, update the wiki.
   Used for version control and collaboration.  Comes bundled with the packaged install.
 
 - **Set-up Instructions After Download of WPILib Installer**  
-  TO BE ADDED SOON...
+  Mount the .iso file using right click -> mount. Then navigate to the mounted drive and run the install application.
+
+- **AdvantageScope**
+
+- **PathPlanner**
 
 ## CAD tools
 - Use the team’s chosen CAD system (e.g., Onshape or SolidWorks).
