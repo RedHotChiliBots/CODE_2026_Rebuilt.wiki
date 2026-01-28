@@ -10,26 +10,26 @@ If something here is missing or out of date, update the wiki.
   - Do not install WPILib from the VS Code Marketplace.
   - Official [installation guide](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/wpilib-setup.html) and [release notes](https://github.com/wpilibsuite/allwpilib/releases/tag/v2026.1.1).
 
-  IMPORTANT:  The WPILib install contains all the coding tools you will need (VS Code, Java, WPILib, git)
-
-- **VS Code**  
-  Use the VS Code bundled with the current WPILib release.
-
-- **Java**  
-  Use the Java version (Java 21) bundled with the current WPILib release.
-
-- **Git**  
-  Used for version control and collaboration.  Comes bundled with the packaged install.
-
 - **Set-up Instructions After Download of WPILib Installer**  
   Mount the .iso file using right click -> mount. Then navigate to the mounted drive and run the install application.
+
+  IMPORTANT:  The WPILib install contains all the coding tools you will need (VS Code, Java, WPILib, git)
+
+  - **VS Code**  
+  Use the VS Code bundled with the current WPILib release.
+
+  - **Java**  
+  Use the Java version (Java 21) bundled with the current WPILib release.
+
+  - **Git**  
+  Used for version control and collaboration.  Comes bundled with the packaged install.
 
 - **AdvantageScope**
 
 - **PathPlanner**
 
 ## CAD tools
-- Use the team’s chosen CAD system (e.g., Onshape or SolidWorks).
+- Use the team’s chosen CAD system (SolidWorks).
 - This repo uses **Git LFS** for CAD files and exports.
 
 ### Git LFS (required for CAD)
