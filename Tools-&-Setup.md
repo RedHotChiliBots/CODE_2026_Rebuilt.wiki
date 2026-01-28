@@ -26,7 +26,6 @@ If something here is missing or out of date, update the wiki.
 
 - **Available from VSCode -> Start Tool**
   - **AdvantageScope**
-
   - **Elastic**
 
 - **PathPlanner**
