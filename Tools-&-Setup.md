@@ -24,7 +24,7 @@ If something here is missing or out of date, update the wiki.
   - **Git**  
   Used for version control and collaboration.  Comes bundled with the packaged install.
 
-- **Available from VSCode -> Start Tool**
+- **Available from VSCode -> Ctrl-Shift-P -> Start Tool**
   - **AdvantageScope**
   - **Elastic**
 
